@@ -1,1 +1,1 @@
-## Fibratus internals
+Internals
